@@ -1,0 +1,13 @@
+# QA / screenshot output (large, not part of the site)
+lab/
+**/lab/
+dist/
+backend/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# deps
+node_modules/

@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title> Junior Web Developer</title>
+    <meta name="description" content="Folio Rifa Bangkit Permana, full stack developer di Depok. Empat proyek, rekam jejak, dan satu cara untuk menghubungi." />
+    <meta name="theme-color" content="#EAE7DD" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23EAE7DD'/><rect x='6' y='6' width='20' height='20' fill='none' stroke='%23191A15' stroke-width='1.5'/><rect x='6' y='16' width='20' height='10' fill='%23191A15'/></svg>"
+    />
+    <link rel="stylesheet" href="scrollcraft.css" />
+    <link rel="stylesheet" href="page.css" />
+  </head>
+  <body>
+    <span data-sc-progress></span>
+    <div class="sc-grain" aria-hidden="true"></div>
+
+    <nav class="tabs" aria-label="Bab halaman">
+      <a class="tabs__tab" href="#orangnya" data-tab="orangnya" aria-label="Bab 01,Identitas"><span aria-hidden="true">01 / Identitas</span></a>
+      <a class="tabs__tab" href="#karya" data-tab="karya" aria-label="Bab 02, Karya"><span aria-hidden="true">02 / Karya</span></a>
+      <a class="tabs__tab" href="#jejak" data-tab="jejak" aria-label="Bab 03, Jejak"><span aria-hidden="true">03 / Jejak</span></a>
+      <a class="tabs__tab" href="#alat" data-tab="alat" aria-label="Bab 04, Alat"><span aria-hidden="true">04 / Alat</span></a>
+      <a class="tabs__tab" href="#tutup" data-tab="tutup" aria-label="Bab 05, Tutup"><span aria-hidden="true">05 / Tutup</span></a>
+    </nav>
+
+    <main id="judul">
+      <!-- 1 · JUDUL: a printed title page, layered planes -->
+      <section class="hero" data-sc-act="flow" data-sc-entry="judul" aria-labelledby="hero-name">
+        <div class="hero__grid" data-sc-parallax="-1.6" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <p class="hero__ghost" data-sc-parallax="-1.0" aria-hidden="true">Sejak 2024</p>
+
+        <p class="hero__kicker">
+          <span>Portofolio</span>
+          <span>Depok, 2026</span>
+        </p>
+
+        <h1 class="hero__name" id="hero-name" data-sc-parallax="0.4">
+          <span>Rifa</span>
+          <span>Bangkit</span>
+          <span>Permana</span>
+        </h1>
+
+        <aside class="hero__slab" data-sc-parallax="1.2" aria-label="Perkenalan singkat">
+          <span class="hero__vertical" aria-hidden="true">Full Stack Developer</span>
+          <p class="hero__where">Depok, Jawa Barat<br />Sejak 2024</p>
+          <p class="hero__line">Saya membangun web dari nol: tampilan, logika, dan data yang membuatnya berguna.</p>
+          <a class="cta" href="mailto:rafifrifa0@gmail.com">Hubungi saya</a>
+        </aside>
+
+        <p class="hero__meta">
+          <span>Full Stack Developer</span>
+          <span>Web · UI/UX</span>
+          <span>Terbuka untuk proyek</span>
+        </p>
+      </section>
+
+      <!-- 2 · ORANGNYA: document chapter -->
+      <section class="chapter chapter--paper about" id="orangnya" data-sc-act="flow" data-sc-entry="orangnya" aria-labelledby="about-title">
+        <div class="wrap about__grid">
+          <header class="about__head" data-sc-in>
+            <p class="folio">01 <span aria-hidden="true">/</span> Identitas</p>
+            <h2 class="display display--lg" id="about-title">Saya lebih suka membangun daripada hanya membicarakan tampilannya.</h2>
+            <div class="prose">
+              <p>
+                Perkenalkan, Rifa. Saya belajar membuat web di SMK TI Dwiguna, Depok. Mulai dari halaman artikel sederhana, web kasir, sampai aplikasi full stack dengan autentikasi dan basis data. Saya senang berada di titik ketika desain,
+                logika, dan data akhirnya bertemu.
+              </p>
+              <p>
+                Di luar kelas, saya pernah PKL di Printok Express dan mengerjakan bagian finishing di PT Sakti Inti Kreatif. Dua tempat itu mengajari hal yang tidak ada di editor: cara bekerja dengan orang, tenggat, dan alat yang tidak bisa
+                di-undo.
+              </p>
+            </div>
+          </header>
+
+          <div class="about__side">
+            <figure class="portrait" data-sc-parallax="-0.5" data-sc-in>
+              <span class="portrait__num" aria-hidden="true">01</span>
+              <img src="assets/portrait.jpg" width="1290" height="1830" alt="Rifa Bangkit Permana memakai headphone di Depok." />
+            </figure>
+
+            <dl class="facts" data-sc-in data-sc-stagger="60">
+              <div class="facts__row">
+                <dt>Basis</dt>
+                <dd>Depok, Jawa Barat</dd>
+              </div>
+              <div class="facts__row">
+                <dt>Sekolah</dt>
+                <dd>SMK TI Dwiguna</dd>
+              </div>
+              <div class="facts__row">
+                <dt>PKL</dt>
+                <dd>Printok Express, Depok</dd>
+              </div>
+              <div class="facts__row">
+                <dt>Fokus</dt>
+                <dd>Junior Web full stack, Backend dan frontend</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 · KARYA: the peak, lateral travel. Hard cut to ink. -->
+      <section class="chapter chapter--ink work" id="karya" data-sc-act="pan" data-sc-span="5" data-sc-entry="karya" aria-labelledby="work-title">
+        <div data-sc-stage class="work__stage">
+          <div class="work__rail" data-sc-pan="0.04">
+            <article class="work__intro">
+              <p class="folio">02 <span aria-hidden="true">/</span> Karya</p>
+              <h2 class="display display--lg" id="work-title">Empat hal yang saya bangun dari nol.</h2>
+              <p class="prose">Semuanya berawal dari latihan: satu masalah kecil, satu halaman, lalu satu sistem yang harus bekerja sampai ujung.</p>
+            </article>
+
+            <article class="plate" style="--i: 0">
+              <span class="plate__rule" aria-hidden="true"></span>
+              <p class="plate__num">02.1</p>
+              <h3 class="plate__title">E-Commerce Platform</h3>
+              <p class="plate__meta">Web · Full stack</p>
+              <p class="plate__copy">Platform e-commerce dengan autentikasi, keranjang, checkout Midtrans, dashboard admin, dan stok real-time.</p>
+              <p class="plate__tech">PHP · HTML · CSS · Java · XAMPP</p>
+              <p class="plate__role">Peran: Full Stack Developer</p>
+            </article>
+
+            <article class="plate" style="--i: 1">
+              <span class="plate__rule" aria-hidden="true"></span>
+              <p class="plate__num">02.2</p>
+              <h3 class="plate__title">Web Event</h3>
+              <p class="plate__meta">Simple Game : Game Development</p>
+              <p class="plate__copy">Aplikasi manajemen tugas kolaboratif dengan drag and drop, sinkronisasi real-time, dan notifikasi.</p>
+              <p class="plate__tech">Game Dev APK · Neatbeans · Construct · Scratch · Roblox Studio</p>
+            </article>
+
+            <article class="plate" style="--i: 2">
+              <span class="plate__rule" aria-hidden="true"></span>
+              <p class="plate__num">02.3</p>
+              <h3 class="plate__title">Companny Web</h3>
+              <p class="plate__meta">Web · Data</p>
+              <p class="plate__copy">Dashboard cuaca dengan forecast tujuh hari, grafik, dan peta interaktif.</p>
+              <p class="plate__tech">React · Chart.js · OpenWeather API · Tailwind</p>
+            </article>
+
+            <article class="plate" style="--i: 3">
+              <span class="plate__rule" aria-hidden="true"></span>
+              <p class="plate__num">02.4</p>
+              <h3 class="plate__title">Design</h3>
+              <p class="plate__meta">UI/UX · Mobile</p>
+              <p class="plate__copy">Desain UI/UX aplikasi mobile banking: prototipe interaktif dan design system.</p>
+              <p class="plate__tech">Figma · React Native · TypeScript</p>
+            </article>
+
+            <article class="work__note">
+              <span class="plate__rule" aria-hidden="true"></span>
+              <p class="plate__num">02.5</p>
+              <h3 class="display display--md">Enam project. Satu akun GitHub.</h3>
+              <p class="prose">Empat di antaranya ada di sini. Beberapa berawal sebagai latihan terarah; semuanya saya bangun sampai bisa dipakai.</p>
+              <a class="cta cta--ink" href="https://github.com/KitzJongun" target="_blank" rel="noreferrer">Lihat kode di GitHub</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 · JEJAK: evidence, a wipe -->
+      <section class="chapter chapter--paper trail" id="jejak" data-sc-act="flow" data-sc-entry="jejak" aria-labelledby="trail-title">
+        <div class="wrap">
+          <header class="trail__head" data-sc-in>
+            <p class="folio">03 <span aria-hidden="true">/</span> Jejak</p>
+            <h2 class="display display--lg" id="trail-title">Tempat yang mengajari saya mengerjakan hal.</h2>
+          </header>
+
+          <ol class="ledger">
+            <li class="ledger__row">
+              <p class="ledger__period">2024</p>
+              <div class="ledger__body">
+                <h3>SMK TI Dwiguna <span>Junior Full Stack Developer</span></h3>
+                <p>Web artikel, web kasir, dasar Excel, dan game pertama di Scratch.</p>
+                <p class="ledger__tech">HTML · CSS · C++ · Excel · Scratch</p>
+              </div>
+            </li>
+            <li class="ledger__row">
+              <p class="ledger__period">2025</p>
+              <div class="ledger__body">
+                <h3>SMK TI Dwiguna <span>Junior Full Stack Developer</span></h3>
+                <p>Aplikasi web full stack, situs portofolio, alur web, dan game di Construct.</p>
+                <p class="ledger__tech">PHP · HTML · CSS · XAMPP · Construct · draw.io</p>
+              </div>
+            </li>
+            <li class="ledger__row">
+              <p class="ledger__period">2026</p>
+              <div class="ledger__body">
+                <h3>PT Sakti Inti Kreatif <span>Finishing</span></h3>
+                <p>Bekerja dengan alat cetak, membuat desain sederhana, dan berkoordinasi dengan tim di Margonda.</p>
+                <p class="ledger__tech">Produksi cetak · CorelDRAW · Adobe · Komunikasi</p>
+              </div>
+            </li>
+            <li class="ledger__row">
+              <p class="ledger__period">2026</p>
+              <div class="ledger__body">
+                <h3>Printok Express <span>Praktik Kerja Lapangan</span></h3>
+                <p>Menyiapkan berkas, mengikuti alur produksi, dan menjaga tenggat di percetakan Depok.</p>
+                <p class="ledger__tech">Produksi cetak · Berkas · Koordinasi</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="evidence">
+            <div class="evidence__head" data-sc-in>
+              <h3 class="display display--md">Bukti di atas kertas</h3>
+              <p class="prose">Empat dari delapan sertifikat. Sisanya soal LKBB, PKL, dan latihan mandiri.</p>
+            </div>
+                                    <div class="evidence__strip" data-sc-reveal="up" data-sc-reveal-at="0.16 0.54">
+              <figure class="evidence__item">
+                <img src="assets/cert-java.jpg" alt="Sertifikat Java Fundamentals dari Oracle, 28 September 2026." />
+                <figcaption>Oracle - Java Fundamentals, 2026</figcaption>
+              </figure>
+              <figure class="evidence__item">
+                <img src="assets/cert-ai.jpg" alt="Sertifikat Dasar-Dasar Implementasi Kecerdasan Artifisial dari KOMDIGI, 2025." />
+                <figcaption>KOMDIGI - Dasar AI, 2025</figcaption>
+              </figure>
+              <figure class="evidence__item">
+                <img src="assets/cert-sertifikat-2026.png" alt="Sertifikat tanpa tepi putih, 19 November 2026." />
+                <figcaption>Sertifikat - 19 Nov 2026</figcaption>
+              </figure>
+              <figure class="evidence__item">
+                <img src="assets/cert-whatsapp-2026.jpg" alt="Sertifikat WhatsApp, 17 November 2026." />
+                <figcaption>WhatsApp - 17 Nov 2026</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5 · ALAT: the quiet list, one heading assembles -->
+      <section class="chapter chapter--paper tools" id="alat" data-sc-act="flow" data-sc-entry="alat" aria-labelledby="tools-title">
+        <div class="wrap">
+          <p class="folio">04 <span aria-hidden="true">/</span> Alat</p>
+          <h2 class="display display--lg tools__title" id="tools-title" data-sc-cue="0.04 0.56 0.2 0.35" data-sc-kinetic="lines">Alat yang saya pakai, dan yang masih saya pelajari.</h2>
+
+          <dl class="tools__list">
+            <div class="tools__group">
+              <dt>Frontend</dt>
+              <dd>React, TypeScript, Next.js, Tailwind CSS, CSS, Framer Motion, Vue.js</dd>
+            </div>
+            <div class="tools__group">
+              <dt>Backend</dt>
+              <dd>PHP, Laravel, Node.js, Express, PostgreSQL, MongoDB, Prisma, Java</dd>
+            </div>
+            <div class="tools__group">
+              <dt>Perkakas</dt>
+              <dd>Git, GitHub, Figma, Vite, Docker, XAMPP, draw.io</dd>
+            </div>
+            <div class="tools__group">
+              <dt>Aplikasi</dt>
+              <dd>Word, Excel, PowerPoint, Canva, Adobe, CorelDRAW</dd>
+            </div>
+            <div class="tools__group">
+              <dt>Game Development</dt>
+              <dd>Scratch, Construct, Roblox Studio, Alice, Greenfoot</dd>
+            </div>
+          </dl>
+
+          <p class="tools__note">Saya tidak mencantumkan angka kemahiran. Yang ada di sini adalah alat yang pernah saya pakai untuk menyelesaikan sesuatu.</p>
+        </div>
+      </section>
+
+      <!-- 6 · TUTUP: the colophon. Last element, resolves and holds. -->
+      <section class="chapter chapter--ink close" id="tutup" data-sc-act="flow" data-sc-entry="tutup" data-sc-verify-hold="true" aria-labelledby="close-title">
+        <div class="wrap close__grid">
+          <div class="close__lead" data-sc-in>
+            <p class="folio">05 <span aria-hidden="true">/</span> Tutup</p>
+            <h2 class="display display--lg" id="close-title">Punya sesuatu yang perlu dibangun?</h2>
+            <p class="close__line">Saya terbuka untuk proyek web, magang, dan kolaborasi kecil. Cara paling cepat: email.</p>
+            <a class="cta cta--ink close__cta" href="mailto:rafifrifa0@gmail.com">Hubungi saya</a>
+            <address class="contact">
+              <a href="mailto:rafifrifa0@gmail.com">rafifrifa0@gmail.com</a>
+              <a href="tel:+6285882541534">0858-8254-1534</a>
+              <a href="https://github.com/KitzJongun" target="_blank" rel="noreferrer">github.com/KitzJongun</a>
+              <a href="https://www.instagram.com/kitzzp3r_19" target="_blank" rel="noreferrer">@kitzzp3r_19</a>
+            </address>
+          </div>
+
+          <div class="close__index" data-sc-in>
+            <h3 class="folio">Indeks</h3>
+            <ol class="index">
+              <li>
+                <a href="#judul"><span>00</span>Judul</a>
+              </li>
+              <li>
+                <a href="#orangnya"><span>01</span>Identitas</a>
+              </li>
+              <li>
+                <a href="#karya"><span>02</span>Karya</a>
+              </li>
+              <li class="index__sub">
+                <a href="#karya"><span>02.1</span>E-Commerce Platform</a>
+              </li>
+              <li class="index__sub">
+                <a href="#karya"><span>02.2</span>Simple Game</a>
+              </li>
+              <li class="index__sub">
+                <a href="#karya"><span>02.3</span>Weather Dashboard</a>
+              </li>
+              <li class="index__sub">
+                <a href="#karya"><span>02.4</span>Mobile Banking UI</a>
+              </li>
+              <li>
+                <a href="#jejak"><span>03</span>Jejak</a>
+              </li>
+              <li>
+                <a href="#alat"><span>04</span>Alat</a>
+              </li>
+              <li>
+                <a href="#tutup"><span>05</span>Tutup</a>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+                <footer class="foot wrap" data-sc-in>
+          <p><span aria-hidden="true">©</span> 2026 Rifa Bangkit Permana</p>
+        </footer>
+      </section>
+    </main>
+
+    <script src="scrollcraft.js"></script>
+    <script src="page.js"></script>
+  </body>
+</html>
+
+
+
+
+
+
+
+
